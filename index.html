@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GREEN API Demo</title>
+
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>GREEN API</h2>
+
+<div class="container">
+
+    <div class="left">
+
+        <input id="idInstance" placeholder="idInstance">
+        <input id="apiToken" placeholder="ApiTokenInstance">
+
+        <button onclick="getSettings()">getSettings</button>
+        <button onclick="getStateInstance()">getStateInstance</button>
+
+        <input id="chatIdMessage" placeholder="77771234567">
+        <input id="messageText" placeholder="Hello World">
+        <button onclick="sendMessage()">sendMessage</button>
+
+        <input id="chatIdFile" placeholder="77771234567">
+        <input id="fileUrl" placeholder="https://example.com/file.png">
+        <button onclick="sendFileByUrl()">sendFileByUrl</button>
+
+    </div>
+
+    <div class="right">
+        <textarea id="response" readonly placeholder="Ответ API"></textarea>
+    </div>
+
+</div>
+
+<!-- Подключаем JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
